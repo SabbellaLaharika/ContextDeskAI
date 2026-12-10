@@ -10,6 +10,12 @@ A production-grade conversational IT Helpdesk AI Agent API built with **FastAPI*
 
 ---
 
+## 🎥 Project Demo
+
+[![Watch the ContextDeskAI Demo on YouTube](https://img.youtube.com/vi/xyVI5-uJwlo/maxresdefault.jpg)](https://youtu.be/xyVI5-uJwlo)
+
+---
+
 ## 🧠 Why Explicit Context Engineering? (The Problem & Solution)
 
 In long-running AI helpdesk conversations, naive chat histories either **exceed the LLM's context window** or **silently drop early turns**, causing **context amnesia** (forgetting a user's ticket ID mid-conversation).
